@@ -1,0 +1,134 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #ECFEE8;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.heading{
+    font-size: 2em;
+    text-align: center;
+    padding: 1em;
+    background-color: #331E36;
+    color: white;
+    width: 100%;
+}
+
+.currency{
+    width: 25%;
+    height: 60vh;
+    padding: 0 2em;
+    margin-top: 5em;
+    background-color: #C2EFEB;
+    border-radius: .7em;
+    border: 2px dashed #6EA4BF;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.currency form{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 3rem;
+    width: 100%;
+}
+
+/* .currency form {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+} */
+
+.amount p{
+    font-size: 1.3em;
+}
+
+#amount__text{
+    width: 100%;
+    padding: 1rem;
+    border-radius: .7em;
+    border: 1px solid gray;
+    font-size: 1.2em;
+}
+
+.from p{
+    font-size: 1.2em;
+}
+
+.from select{
+    border: none;
+    background-color: #C2EFEB;
+    outline: none;
+}
+
+.to p{
+    font-size: 1.2em;
+}
+
+.to select{
+    border: none;
+    background-color: #C2EFEB;
+    outline: none;
+}
+
+.dropdown__list {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.icon {
+    margin-top: 1.5em;
+    font-size: 1.2em;
+}
+
+#exchange  {
+    font-size: 1.2em;
+}
+
+#btn {
+    font-size: 1.1em;
+    padding: 1em;
+    border-radius: .7em;
+    border: 1px solid gray;
+    color: white;
+    background-color: #331E36;
+    transition: .3s;
+    cursor: pointer;
+    width: 100%;margin-top: 10px;
+}
+
+#btn:hover{
+    background-color: #48304b;
+}
+
+
+.from__select,
+.to__select {
+    border: 1px solid #48304b;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 0;
+    padding: .6rem .2rem;
+    width: 8em;
+    height: 3em;
+    border-radius: .7em;
+}
+
+.from__select img,
+.to__select img{
+    width: 40px;
+}
